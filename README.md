@@ -262,7 +262,7 @@ If your warehouse billing workflow connects to ERP inventory profitability, mult
 - **[cin7-excel-reporting-template](https://github.com/HyVoid/cin7-excel-reporting-template)** — Converts Cin7 Core and Omni CSV exports into SKU gross margins, multi-warehouse ATP availability, ABC inventory health, and PO cost variance reports.
 - **[inventory-allocation-fulfillment-excel](https://github.com/HyVoid/inventory-allocation-fulfillment-excel)** — Reconciles physical stock, order reservations, in-transit containers, and open POs across multiple warehouse locations to evaluate OTIF feasibility and net procurement needs.
 - **[landed-cost-calculator-excel](https://github.com/HyVoid/landed-cost-calculator-excel)** — Reconciles ERP SKU-level landed costs against freight forwarder bills and allocation methodologies to trace margin erosion.
-- **[shop-floor-mrp-kanban-excel-system](https://github.com/HyVoid/Material-Flow-Control)** — Calculates BOM-driven material requirements and Kanban replenishment signals from shift-level production schedules.
+- **[Material-Flow-Control](https://github.com/HyVoid/Material-Flow-Control)** — Calculates BOM-driven material requirements and Kanban replenishment signals from shift-level production schedules.
 
 ---
 
