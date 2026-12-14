@@ -3,8 +3,8 @@
 <img width="1402" height="790" alt="Warehouse Billing & 3PL Invoicing Dashboard" src="https://github.com/user-attachments/assets/b73edba8-2477-4a96-8b3b-579af1c883c1" />
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-lightgrey.svg)](LICENSE)
-[![Excel](https://img.shields.io/badge/Microsoft%20Excel-365%20%7C%202024-217346)](https://github.com/HyVoid/3PL-logistics-invoicing-tracker#technical-details)
-[![No VBA](https://img.shields.io/badge/VBA-None-2251FF)](https://github.com/HyVoid/3PL-logistics-invoicing-tracker#technical-details)
+[![Excel](https://img.shields.io/badge/Microsoft%20Excel-365%20%7C%202024-217346)](https://github.com/HyVoid/Warehouse-Billing-tracker#technical-details)
+[![No VBA](https://img.shields.io/badge/VBA-None-2251FF)](https://github.com/HyVoid/Warehouse-Billing-tracker#technical-details)
 
 A focused **Warehouse Billing Excel Template and 3PL Invoicing Workbook (`.xlsx`)** built for 3PL providers, fulfillment centers, warehouse operations managers, logistics finance teams, and independent storage facility owners. It turns daily operational receiving, storage, pick-and-pack labor, and transport logs into automated **biweekly (or monthly) customer billing summaries** and **printable single-page customer statements**—using centralized rate cards, tiered pallet space rules, minimum billable hour thresholds, and two-stage Data Health and Invoice Health diagnostics, with no VBA macros or heavyweight WMS software.
 
@@ -239,7 +239,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the 3PL Warehouse Billing bug report form](https://github.com/HyVoid/3PL-logistics-invoicing-tracker/issues/new?template=bug-report.yml) *(include your workbook version, Excel version, affected worksheet or workflow step, expected vs. actual result, and reproducible steps)*
+- **Report a bug or issue:** [Open the 3PL Warehouse Billing bug report form](https://github.com/HyVoid/Warehouse-Billing-tracker/issues/new?template=bug-report.yml) *(include your workbook version, Excel version, affected worksheet or workflow step, expected vs. actual result, and reproducible steps)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *Privacy & data handling reminder: Share synthetic or adequately de-identified examples only. Do not publish raw workbooks, client account names, contracted 3PL rate cards, customer shipment logs, warehouse addresses, invoices, or confidential operational datasets in public GitHub issues or discussions. Use fictional customer IDs, pallet counts, and rates. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—test with synthetic data whenever uncertain.*
