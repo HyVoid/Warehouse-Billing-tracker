@@ -1,306 +1,287 @@
-# 📦 Warehouse Billing Excel Template & 3PL Invoicing System Spreadsheet
-<img width="1402" height="790" alt="image" src="https://github.com/user-attachments/assets/b73edba8-2477-4a96-8b3b-579af1c883c1" />
+# Warehouse Billing Excel Template & 3PL Invoicing System (Storage, Handling & Freight Statement Workbook)
 
+<img width="1402" height="790" alt="Warehouse Billing & 3PL Invoicing Dashboard" src="https://github.com/user-attachments/assets/b73edba8-2477-4a96-8b3b-579af1c883c1" />
 
-[![Excel](https://img.shields.io/badge/Microsoft%20Excel-365%20%7C%202021%2B-217346?style=flat-square\&logo=microsoft-excel\&logoColor=white)](#requirements) [![No VBA](https://img.shields.io/badge/VBA-None-2251FF?style=flat-square)](#why-this-tool-exists) [![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey?style=flat-square)](#license)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-lightgrey.svg)](LICENSE)
+[![Excel](https://img.shields.io/badge/Microsoft%20Excel-365%20%7C%202024-217346)](https://github.com/HyVoid/3PL-logistics-invoicing-tracker#technical-details)
+[![No VBA](https://img.shields.io/badge/VBA-None-2251FF)](https://github.com/HyVoid/3PL-logistics-invoicing-tracker#technical-details)
 
-Looking for a reliable **warehouse billing Excel template**? This automated **3PL logistics invoicing tracker** and **fulfillment center management spreadsheet** is designed to seamlessly calculate **warehouse storage fees**, **pick and pack labor hours**, and **freight transport charges**. Replace manual, error-prone data entry with a unified **warehouse management Excel system** that instantly groups daily operational records into biweekly billing cycles and generates customer-ready invoices—without the massive overhead of a complex enterprise Warehouse Management System (WMS).
+A focused **Warehouse Billing Excel Template and 3PL Invoicing Workbook (`.xlsx`)** built for 3PL providers, fulfillment centers, warehouse operations managers, logistics finance teams, and independent storage facility owners. It turns daily operational receiving, storage, pick-and-pack labor, and transport logs into automated **biweekly (or monthly) customer billing summaries** and **printable single-page customer statements**—using centralized rate cards, tiered pallet space rules, minimum billable hour thresholds, and two-stage Data Health and Invoice Health diagnostics, with no VBA macros or heavyweight WMS software.
 
-> 🌐 **Live Web Application (Test the Engine)**  
-> [Launch Free Web-Based 3PL Warehouse Billing Calculator App (No Installation Required)](https://hyvoid.github.io/3PL-logistics-invoicing-tracker/)
->
-> 📥 **Downloadable Excel File (Keep Your Data Secure)**  
-> [Download the Reusable Warehouse Billing & 3PL Invoicing Excel Template (.xlsx)](https://www.theseusworkshop.com/l/liwdi?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=warehouse-billing-control)
+**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/3PL-logistics-invoicing-tracker/) — Explore a representative warehouse billing and 3PL rate-card workflow in your browser to see how storage tiers, handling minimums, and billing cycles interact. This browser trial demonstrates the problem-solving process; it does not include the full offline Excel workbook, multi-cycle operational ledger capacity, or printable PDF statement workflow.
 
----
-
-## Target Users & Fulfillment Scenarios: Who Needs This Spreadsheet?
-
-This section maps specific logistics job titles to their most common operational tracking scenarios, ensuring you find exactly the **logistics software alternative** you are searching for.
-
-### 1. 3PL & Fulfillment Center Operators Searching for Billing Software Alternatives
-- **Primary Search Intent:** *3PL billing software Excel template, fulfillment center pricing spreadsheet*
-- **Operational Scenario:** Managing multi-client accounts where daily inbound receiving, order picking, cross-docking, and pallet storage must be accurately tracked and billed on strict biweekly or monthly schedules.
-
-### 2. Warehouse Operations Managers Needing Storage Fee Calculators
-- **Primary Search Intent:** *Warehouse handling and storage fee calculator, pallet tracking spreadsheet*
-- **Operational Scenario:** Transitioning from unstructured daily logs to a standardized operational workflow that proves to clients exactly how many warehouse labor hours and pallet footprint spaces were utilized.
-
-### 3. Logistics Finance Teams Looking for Freight Invoice Templates
-- **Primary Search Intent:** *Freight and storage invoice template Excel, 3PL billing reconciliation*
-- **Operational Scenario:** Eliminating the end-of-month manual reconciliation panic by relying on a single source of truth that clearly separates "missing receiving data" from actual "spreadsheet calculation errors."
-
-### 4. Independent Storage Facility Owners
-- **Primary Search Intent:** *Pallet storage tracking spreadsheet, inventory carrying cost calculator*
-- **Operational Scenario:** Charging clients based strictly on inventory footprint and duration, requiring an automated way to track days-in-storage against dynamic minimum space thresholds.
+**Use the Excel workbench:** [Get the Warehouse Billing & 3PL Invoicing Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/liwdi?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=warehouse-billing-control) — Run recurring daily operations logging and biweekly customer billing locally on your own client rate cards and shipment records while keeping commercial data offline.
 
 ---
 
-## Core Logistics Operational Pain Points & Built-In Excel Solutions
+## Browser Demo vs. Excel Workbook at a Glance
 
-This toolkit acts as a bridge between physical warehouse operations and supply chain finance. It maps common 3PL billing bottlenecks directly to automated spreadsheet solutions.
+The **Browser Demo** (hosted via GitHub Pages) is a lightweight trial experience that demonstrates how daily warehouse records translate into tiered storage, handling, and transport charges before you adopt the spreadsheet. The **Excel Workbook (`.xlsx`)** is the complete offline operational billing tool connecting centralized settings, the daily operations engine, biweekly customer-period summaries, and print-ready single-page billing statements.
 
-| Logistics Operational Bottleneck (Pain Point) | Automated Excel Billing Solution (How We Fix It) | Business Impact & KPI (Target Metrics) |
+| Capability / Component | Browser Demo (Trial Experience) | Excel Workbook (`.xlsx`) |
+| :--- | :---: | :---: |
+| **Best For** | Exploring 3PL rate-card logic and tiered storage/handling billing on sample records | Running ongoing daily warehouse logging, biweekly reconciliation, and customer invoicing locally |
+| **Access & Format** | Free browser walkthrough (no installation or account required) | Local Microsoft Excel `.xlsx` workbook (available via [Theseus Workshop](https://www.theseusworkshop.com/l/liwdi?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=warehouse-billing-control)) |
+| **Privacy & Offline Use** | Runs in a web browser; use synthetic test figures only | Runs fully offline on your local computer; client accounts, rate cards, and shipment logs stay in your own files |
+| **Save & Multi-Cycle Archiving** | Session-based trial only | Maintain ongoing operational logs locally (recommended up to ~100,000 rows per workbook) and archive annually |
+| **Centralized 3PL Rate Cards & Cycle Rules** | Representative parameter view | Dedicated `System Settings & Assumptions` sheet governing cycle anchors, daily storage rates, labor minimums, pallet tiers, and transport fees |
+| **Daily Warehouse Operations & Charge Engine** | Sample operational preview | Dynamic-array `Warehouse Operations & Billing Engine` calculating prorated storage days, billed pallet blocks, handling, and transport charges |
+| **Two-Stage Data & Invoice Health Diagnostics** | Basic status view | Explicit **Data Health** (input-level gaps) and **Invoice Health** (billing-output verification) checks |
+| **Biweekly Customer-Period Aggregation** | Simplified summary view | Automated `Biweekly Billing Summary` grouping storage, handling, and freight totals by customer and billing period |
+| **Printable Customer Billing Statements** | — | Selector-driven `Single-Page Billing Statement` formatted for direct Print or PDF export |
+| **Formula Transparency & Macro-Free Design** | Fixed web interface | Inspectable native modern Excel formulas (`MAP`, `LAMBDA`, `UNIQUE`, `FILTER`); zero VBA macros |
+
+*Note: Current pricing, licensing, and delivery details for the Excel workbook are listed on the [official product page](https://www.theseusworkshop.com/l/liwdi?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=warehouse-billing-control).*
+
+---
+
+## What It Helps You Track
+
+3PL billing breaks down when daily warehouse logs, client storage tiers, and finance invoices live in separate spreadsheets. This workbook connects physical warehouse activity directly to auditable customer charges across five recurring bottlenecks:
+
+| User Question / Logistics Billing Pain Point | What the Workbook Handles | Result or Decision Supported |
 | :--- | :--- | :--- |
-| **Complex Multi-Variable Fulfillment Pricing** | **Dynamic 3PL Rate Card Engine:** Cross-references storage days, billable pallet capacity tiers, and minimum pick-and-pack thresholds. | Accuracy in **3PL handling charges** and reduction of unbilled labor leakage. |
-| **Disconnected Billing Periods & Cycle Mismatches** | **Biweekly Cycle Aggregator:** Groups disparate inbound/outbound logistics receiving logs into fixed monthly or biweekly **invoicing cycles** automatically. | Faster **order fulfillment tracking** and reduced Days Sales Outstanding (DSO). |
-| **Phantom Pallet Discrepancies & Footprint Loss** | **Pallet Space Tier Calculator:** Converts physical unit quantities into billed tier spaces (e.g., 12 physical pallets = 20 billed spaces). | Capturing true **warehouse storage fee** revenue and optimizing space utilization. |
-| **Missing Operational Triggers (Data Gaps)** | **Data Health Validation Layer:** Flags missing dispatch dates, SKU anomalies, or undefined transport markers before the invoice is generated. | Elimination of **freight billing errors**, ensuring 100% data compliance before client submission. |
+| **How do we convert physical pallet counts into contracted storage billing tiers?** | Applies centralized pallet-tier rounding rules (e.g., 10-pallet block thresholds where 12 physical pallets bill as 20 pallet spaces) alongside receiving and dispatch dates. | Captures contracted **warehouse storage fee** revenue accurately without manual tier lookups. |
+| **How do we track pick-and-pack labor hours and minimum billable thresholds?** | Evaluates logged handling labor hours against configured minimum billable hour floors and hourly rates inside `Warehouse Operations & Billing Engine`. | Reduces unbilled labor leakage and links direct handling effort cleanly to each client account. |
+| **How do we group daily receiving, handling, and freight logs into biweekly cycles?** | Maps daily operational dates to fixed biweekly (or monthly) periods from a configurable cycle anchor date and aggregates totals in `Biweekly Billing Summary`. | Speeds up period-end reconciliation and keeps customer-period totals aligned across operations and finance. |
+| **How do we know whether a blank or unusual invoice is missing data or zero activity?** | Separates source-level **Data Health** checks (missing dispatch dates, SKU anomalies, undefined transport markers) from output-level **Invoice Health** checks. | Prevents premature client billing and eliminates blind formula troubleshooting at cycle close. |
+| **How do we turn raw operational rows into a clean customer-ready invoice?** | Filters validated operational line items by selected customer and billing period into a formatted `Single-Page Billing Statement`. | Generates a consistent, traceable statement ready for internal review and Print / PDF export. |
 
 ---
 
-## 3PL Billing Comparison: Traditional Spreadsheets vs. Automated Toolkit
+## Quick Start Workflow
 
-Avoid the three most common traps in supply chain invoicing by upgrading your operational workflow with this structured template.
+Once configured, the workbook follows a low-maintenance recurring routine: **set the rules once, record daily work, review health diagnostics, and bill the customer**.
 
-| Logistics Invoicing Workflow Area | Traditional Manual Spreadsheet Tracking | Automated 3PL Billing Toolkit (This Repo) |
+### Step 1: Configure Rate Cards & Billing-Cycle Rules (`System Settings & Assumptions`)
+Open `System Settings & Assumptions` to centralize your commercial billing terms:
+- Set your **billing-cycle anchor date** (e.g., biweekly or monthly cadence).
+- Define **daily pallet storage rates**, **pallet space billing tiers** (e.g., 10-pallet block minimums), **pick-and-pack hourly labor rates**, **minimum billable work hours**, and **freight transport activation fees**.
+
+### Step 2: Log Daily Warehouse Activity (`Warehouse Operations & Billing Engine`)
+Enter everyday fulfillment activity in the designated operational input columns—inbound receiving dates, dispatch dates, customer account, physical pallet counts, actual handling labor hours, and transport status markers. Dynamic-array formulas calculate storage duration, billed pallet tiers, handling totals, and transport charges automatically while flagging missing inputs in the **Data Health** column.
+
+### Step 3: Reconcile Biweekly Customer Summaries (`Biweekly Billing Summary`)
+
+<img width="1920" height="790" alt="Biweekly Billing Summary View" src="https://github.com/user-attachments/assets/3bb40b05-5f3c-4e7d-8dd6-7be3fbee401c" />
+
+Before closing a billing cycle, switch to `Biweekly Billing Summary` to review aggregated storage, material handling, and freight transport charges grouped by customer and billing period. Clear any **Data Health** warnings (such as missing dispatch dates or undefined transport markers) before issuing statements.
+
+### Step 4: Verify Invoice Health & Export Customer Statements (`Single-Page Billing Statement`)
+Select a customer account and billing period on `Single-Page Billing Statement`, confirm that **Invoice Health** displays a valid billing state, review the itemized charges, and print or export directly to PDF.
+
+> **Browser Demo vs. Full Excel Scope:** You can test how rate-card parameters and operational inputs calculate storage, handling, and transport charges in the [Interactive Browser Trial Experience](https://hyvoid.github.io/3PL-logistics-invoicing-tracker/). Maintaining persistent daily logs (up to ~100,000 rows), auditing multi-client biweekly summaries, and exporting PDF customer statements require the [Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/liwdi?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=warehouse-billing-control).
+
+---
+
+## The Business Logic & Methodology
+
+### The Industry Logic Behind 3PL Warehouse Billing (and 4 Costly Blind Spots)
+
+> **Core Principle:** Accurate 3PL billing requires **decoupling physical warehouse operations from commercial pricing rules**—staff should record objective operational facts (dates, pallets, labor hours, transport flags), while a centralized billing engine translates those facts into contracted financial units and verifies data health before any invoice leaves the building.
+
+Fulfillment centers and independent storage operators repeatedly lose margin or face client invoice disputes because of four recurring blind spots:
+
+#### 1. The "Flat Unit Counting" Blind Spot (Missing Contracted Space Tiers)
+- **What happens in practice:** A facility bills storage strictly on a 1:1 physical pallet count—charging a client for 12 pallets even when the warehouse SLA specifies 10-pallet block increments.
+- **Why the common approach fails:** Ad-hoc spreadsheets calculate $\text{Pallets} \times \text{Days} \times \text{Rate}$ directly without applying contractual rounding tiers or minimum space commitments.
+- **The consequence:** The warehouse absorbs wasted rack capacity and leaves contracted storage revenue unbilled cycle after cycle.
+- **How this workbook addresses it:** `System Settings & Assumptions` centralizes pallet-tier logic so physical counts convert automatically into billable space tiers (e.g., 12 physical pallets $\rightarrow$ 20 billed spaces) across all records.
+
+#### 2. The "Unbilled Micro-Labor" Blind Spot (Ignoring Activity-Based Minimums)
+- **What happens in practice:** Warehouse staff spend 15–20 minutes on small pick-and-pack tasks, cross-docking, or special repalletizing, and those fractional hours either go unrecorded or bill at tiny amounts that fail to cover setup overhead.
+- **Why the common approach fails:** Flat monthly retainers or unfloored hourly logs fail to apply Activity-Based Costing (ABC) with minimum billable labor thresholds.
+- **The consequence:** High-touch, low-volume accounts quietly erode warehouse labor margins.
+- **How this workbook addresses it:** The billing engine evaluates actual handling hours against centralized minimum billable hour thresholds and hourly rates, tying direct labor recovery cleanly to each client activity row.
+
+#### 3. The "Mixed Operations & Finance Sheet" Blind Spot
+- **What happens in practice:** Warehouse floor leads and finance staff edit the same manual billing workbook—copying rate formulas down every two weeks and typing ad-hoc overrides directly into summary tabs.
+- **Why the common approach fails:** Mixing raw activity entry with hard-coded rates causes rate updates to miss older rows and makes invoice totals impossible to trace back to specific receiving or dispatch dates.
+- **The consequence:** End-of-month reconciliation turns into hours of manual checking, and clients question invoice line items that cannot be audited cleanly.
+- **How this workbook addresses it:** The workbook enforces a **Single Source of Truth** with centralized parameters: operations record facts once in the input area, while calculation, summary, and statement views pull dynamically from that source.
+
+#### 4. The "Blank Invoice Mystery" Blind Spot (No Separation Between Input Gaps and Output Errors)
+- **What happens in practice:** Finance selects a customer and billing period to generate a statement, and either a charge appears as $\$0$ or an expected shipment is missing.
+- **Why the common approach fails:** Standard spreadsheets do not distinguish between a genuinely inactive period, a broken lookup formula, and an incomplete operational row (such as a missing dispatch date or undefined transport marker).
+- **The consequence:** Teams either delay billing while hunting through formulas or send incomplete invoices that trigger credit memos and slow down collections (DSO).
+- **How this workbook addresses it:** Two-stage diagnostics separate **"Can I trust the operational record?"** (**Data Health**) from **"Is this customer statement complete and valid?"** (**Invoice Health**) before PDF export.
+
+---
+
+### Why Understanding 3PL Billing Rules Is Easy — But Applying Them Yourself Breaks Down
+
+Individually, multiplying storage days by a daily rate or summing hourly labor is simple. Running a multi-client 3PL billing sheet reliably across biweekly cycles breaks down because six operational variables constantly interact:
+
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
 | :--- | :--- | :--- |
-| **Rate Card & Client Pricing Updates** | **Rebuilding Logic Every Cycle:** Formulas for storage costs and freight rates must be manually copied, pasted, and audited across multiple tabs. | **Centralized Parameter Controls:** Change storage rates or pallet fees once in the Settings layer; all historical and future logistics invoices update automatically. |
-| **Pallet Storage Space Calculations** | **Flat Unit Counting:** Treats every pallet as a simple 1:1 unit, missing out on contracted revenue from tiered storage space agreements. | **Configurable Billing Tiers:** Automatically applies tier-based rounding (e.g., minimum 10-pallet block charging) based on individual SLA contracts. |
-| **End-of-Month Invoice Error Diagnostics** | **Blind Troubleshooting:** A blank invoice could mean a broken VLOOKUP, a missing client ID, or simply zero warehouse activity. | **Explicit Invoice Health Status:** Diagnostic dashboard explicitly flags whether supply chain data is missing, mismatched, or inactive. |
+| **Biweekly Cycle Anchor Alignment** | Manually assigning receiving and dispatch dates into 14-day periods causes off-by-one cycle errors and double-billed or skipped days at period boundaries. | Maps operational dates systematically from a centralized cycle anchor date in `System Settings & Assumptions`. |
+| **Pallet Space Tier Rounding** | Hard-coded `ROUNDUP` or nested `IF` formulas copied across thousands of rows break or drift out of sync whenever a tier threshold changes. | Evaluates physical pallet counts dynamically against centralized billing-tier rules using `MAP()` and `LAMBDA()`. |
+| **Handling Minimums & Freight Triggers** | Applying minimum billable hours and conditional transport activation fees manually leads to inconsistent line calculations across operators. | Standardizes handling floors and freight activation logic inside the dynamic-array billing engine. |
+| **Growing Daily Operational Logs** | Dragging formulas down every morning or week introduces skipped rows, partial ranges in summary `SUMIFS`, and broken print areas. | Uses modern Excel dynamic arrays (`MAP`, `LAMBDA`, `UNIQUE`, `FILTER`) so calculated charges and period lists expand automatically as rows are added. |
+| **Missing Dates & Incomplete Floor Entries** | An empty dispatch date or undefined transport marker silently produces negative storage days, `#VALUE!` errors, or understated revenue. | Surfaces incomplete or inconsistent rows immediately through the **Data Health** validation layer. |
+| **Multi-Client Statement Extraction** | Filtering raw logs manually and copying rows into separate Word or Excel invoice templates risks exposing one client's lines on another client's bill. | Uses dynamic `FILTER()` extraction on `Single-Page Billing Statement` paired with an explicit **Invoice Health** status check. |
 
 ---
 
-## How to Automate Your 3PL Invoicing in 4 Steps (Quick Start Tutorial)
+### Everyday DIY Spreadsheets vs. This Workbook
 
-Stop copying and pasting fragile formulas. Follow this operational sequence to establish a reliable, repeatable fulfillment billing cycle:
+An experienced logistics analyst can build a custom billing spreadsheet from scratch given enough setup time. The practical difference is how consistently the workflow separates operations from pricing and catches errors before statements go out:
 
-### Step 1: Configure Your Warehouse Rate Cards (Pricing Setup)
-Open the **System Settings & Assumptions** tab to define your core logistics parameters:
-- Set your cycle anchor date (e.g., Biweekly or Monthly billing).
-- Define daily storage rates, pick-and-pack hourly rates, and freight transport activation fees.
-- Establish minimum billable warehouse work hours and pallet space billing tiers.
-
-### Step 2: Log Daily Warehouse Operations (Data Entry)
-Input your everyday fulfillment activity into the **Warehouse Operations & Billing Engine**:
-- Paste inbound receiving dates, dispatch dates, physical pallet counts, and actual handling labor hours.
-- *Feature Check:* The system will automatically flag missing data and calculate the prorated storage duration and handling totals in real-time.
-
-### Step 3: Audit Biweekly Billing Summaries (Reconciliation)
-<img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/3bb40b05-5f3c-4e7d-8dd6-7be3fbee401c" />
-
-Switch to the **Biweekly Billing Summary** dashboard before the end of the month:
-- Review aggregated inventory storage, material handling, and freight transport totals grouped by customer account.
-- Verify the *Data Health Checks* to ensure no missing operational variables (like an empty dispatch date) are skewing your logistics revenue.
-
-### Step 4: Generate Customer Statements & Secure Your Reusable Asset
-Select a specific 3PL client and billing period to instantly generate a clean, exportable **Single-Page Billing Statement**. 
-
-👉 **Ready to standardize your warehouse invoicing permanently?**  
-Test your pricing models in the free web calculator above to see the logic in action. Once you are satisfied with the workflow, **[Download the Reusable Warehouse Billing Excel Template here](https://www.theseusworkshop.com/l/liwdi?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=warehouse-billing-control)** to deploy a secure, offline, and lifetime-accessible billing framework for your daily logistics operations.
+| Real-World Challenge | Common DIY / Manual Spreadsheet Approach | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Updating Rate Cards & Thresholds** | Searching multiple tabs and manually copying revised storage, labor, or freight formulas down operational rows. | Centralizes commercial assumptions in `System Settings & Assumptions` so updates flow automatically across calculations. |
+| **Contracted Pallet Tier Billing** | Counting pallets 1:1 or manually adjusting invoice totals at period close to match block-tier SLAs. | Converts physical pallets into billable space tiers automatically according to configured tier parameters. |
+| **End-of-Period Reconciliation** | Manually scanning hundreds of rows to figure out why a customer total looks low or blank. | Provides explicit two-stage **Data Health** and **Invoice Health** diagnostics alongside `Biweekly Billing Summary`. |
+| **Customer Statement Generation** | Manually filtering tables, copying lines into a separate invoice file, and reformatting print layouts each cycle. | Generates a selector-driven `Single-Page Billing Statement` ready for Print / PDF export—while keeping contract review, credit approval, and payment collection firmly under your team's control. |
 
 ---
 
-## The Business Logic & Methodology: How We Solve 3PL Invoicing
+## Who Uses It & Supported Scenarios
 
-This toolkit is built upon proven supply chain management principles. It is not just a collection of formulas, but a structured methodology to solve real-world commercial logistics problems:
+### Intended Users
+- **3PL & Fulfillment Center Operators:** Track multi-client inbound receiving, pick-and-pack labor, cross-docking, and pallet storage on strict biweekly or monthly billing schedules without adopting enterprise WMS billing modules.
+- **Warehouse Operations Managers:** Standardize daily floor logging so actual handling labor hours and pallet footprints translate transparently into verifiable client charges.
+- **Logistics Finance & Billing Teams:** Reconcile biweekly operational activity cleanly before invoicing, separating missing operational records from billing-output issues.
+- **Independent Storage Facility Owners:** Bill clients accurately based on storage duration, physical pallet footprint, and minimum space block tiers.
 
-1. **Activity-Based Costing (ABC) Integration:** Instead of flat monthly fees, this template utilizes ABC principles. It ties direct labor (handling hours) and physical footprint (pallet storage days) directly to the specific client utilizing those resources, ensuring precise cost recovery and margin protection.
-2. **Decoupling Operations from Billing:** In many warehouses, operational logs and financial invoices are mixed, leading to corrupted data. This template introduces a structural decoupling: warehouse staff only input raw operational facts (dates, pallets, hours), while the automated engine strictly handles the financial translation based on predefined rate cards.
-3. **Standardizing the Unpredictable:** Logistics is inherently messy—clients ship partial pallets, shipments are delayed, and storage days fluctuate. By implementing "Tiered Billing" and "Minimum Thresholds" logic within the spreadsheet, the tool mathematically standardizes these unpredictable physical variables into predictable, billable financial units.
+### Supported Scenarios
+- **Biweekly or Monthly 3PL Client Invoicing:** Grouping daily storage, handling, and freight events into standardized customer-period summaries and printable PDF statements.
+- **Tiered Pallet Space & Minimum Labor Recovery:** Applying contracted block-space rounding and minimum billable labor hour floors consistently across client logs.
+- **Pre-Invoice Data Hygiene Audits:** Catching missing dispatch dates, SKU anomalies, and unflagged transport entries before statements are sent to customers.
 
-A spreadsheet becomes a true business asset when it does more than store information—it must make an underlying commercial process easier to repeat, audit, and scale.
+### Scope Boundaries & Limitations
+This workbook is a **focused operational billing-control and statement-generation tool** in Microsoft Excel. Out of the box, it is **not** intended to replace:
+- A full Warehouse Management System (WMS) with barcode scanning, bin-location management, or pick-path routing.
+- Real-time inventory management software or multi-warehouse order allocation engines.
+- Statutory accounting software, accounts-receivable aging ledgers, CRM platforms, payment collection gateways, or general ERPs.
+- Contract validation (the workbook calculates charges strictly according to the commercial rules you configure; verifying contract alignment remains your team's responsibility).
+- **Excel Compatibility & Volume Limits:** Relies on modern Excel dynamic-array and lambda functions (`MAP`, `LAMBDA`, `UNIQUE`, `FILTER`). Requires **Microsoft 365**, **Excel 2024**, or **Excel for the Web** (Excel 2013, Excel 2016, Excel 2019, and perpetual Excel 2021 without `MAP`/`LAMBDA` support are not compatible). For responsive performance, keep operational logs below approximately **100,000 rows per workbook** and archive older periods annually.
 
 ---
 
+## Technical Details
 
-## Core Workflow
+<details>
+<summary><strong>For technical reviewers, Excel practitioners, and logistics analysts — expand to inspect the core workflow, design principles, operating cycle, maintenance rules, and compatibility details.</strong></summary>
+
+### Core Workflow & Module Flow
 
 ```text
-SYSTEM SETTINGS
-      ↓
-Warehouse Operations
-      ↓
-Data Health Check
-      ↓
-Automatic Charge Calculation
-      ↓
-Biweekly Billing Period
-      ↓
-Customer + Period Summary
-      ↓
-Invoice Health Check
-      ↓
+SYSTEM SETTINGS & ASSUMPTIONS
+      │
+      ▼
+Warehouse Operations & Billing Engine
+      │
+      ▼
+Data Health Check (Input-Level Validation)
+      │
+      ▼
+Automatic Charge Calculation (Storage + Handling + Freight)
+      │
+      ▼
+Biweekly Billing Period Grouping
+      │
+      ▼
+Biweekly Billing Summary (Customer + Period Totals)
+      │
+      ▼
+Invoice Health Check (Output-Level Validation)
+      │
+      ▼
 Single-Page Billing Statement
-      ↓
-Print / PDF
+      │
+      ▼
+Print / Export to PDF
 ```
 
-The result is not a general warehouse management system.
+### Architecture & Design Principles
 
-It is a **focused billing-control workflow** built around one recurring business problem.
+1. **Single Source of Truth:** Operational facts (dates, customer IDs, pallets, labor hours, transport flags) are recorded once in the operational log. Summary dashboards and customer statements derive dynamically from that source for complete traceability.
+2. **Centralized Commercial Parameters:** Storage rates, pallet tier increments, hourly handling rates, minimum billable hours, transport fees, and billing-cycle anchors live in `System Settings & Assumptions` rather than being scattered across formulas.
+3. **Two-Stage Calculation + Diagnosis:** Separates **"What is the charge?"** from **"Can I trust the input and output?"**—using **Data Health** for source-level completeness and **Invoice Health** for statement-level billing readiness.
+4. **Macro-Free Dynamic Arrays:** Built entirely on native modern Excel functions (`MAP`, `LAMBDA`, `UNIQUE`, `FILTER`) with zero VBA macros or external add-ins.
 
----
+### Typical Operating Cycle
 
-## Design Principles
+#### Initial Setup
+1. Open the workbook and review `System Settings & Assumptions`.
+2. Enter your applicable daily storage rates, pallet space billing tiers, pick-and-pack hourly rates, minimum billable hours, transport activation fees, and billing-cycle anchor date.
 
-### Single Source of Truth
+#### Daily Operations
+1. Append new warehouse activity rows to the operational log in `Warehouse Operations & Billing Engine`.
+2. Record receiving and dispatch dates, physical pallet counts, handling labor hours, and transport markers.
+3. Review **Data Health** flags to resolve missing dates or incomplete fields immediately.
 
-Operational facts are entered in one place. Summary and billing views derive their information from that source.
+#### Biweekly (or Monthly) Billing Close
+1. Open `Biweekly Billing Summary` and review customer-period totals.
+2. Switch to `Single-Page Billing Statement` and select the target customer and billing period.
+3. Confirm **Invoice Health** reports a valid billing state.
+4. Review the extracted line items and Print or export directly to PDF.
 
-This reduces duplicated entry and makes it easier to trace a billing total back to the underlying operational record.
+### Maintenance Rules & Dynamic-Array Hygiene
+- Update only the designated operational input columns and centralized settings; never overwrite formula-generated calculation columns manually.
+- Keep the dynamic-array spill area in the operational sheet unobstructed so formulas automatically expand into newly appended rows (blocking cells trigger `#SPILL!` errors).
+- Keep dispatch dates current and resolve Data Health warnings prior to billing close.
+- Archive closed historical data into separate annual workbooks if operational logs approach ~100,000 rows.
 
-### Parameters in One Place
+### Software Compatibility
+- **Required:** **Microsoft 365**, **Excel 2024**, or **Excel for the Web** supporting dynamic-array and lambda functions (`MAP`, `LAMBDA`, `UNIQUE`, `FILTER`).
+- **Not supported:** Excel 2013, Excel 2016, Excel 2019, perpetual Excel 2021 (which does not natively support `MAP` or `LAMBDA`), or third-party spreadsheet software lacking equivalent dynamic-array and lambda support.
+- **VBA / Macros:** None required (`.xlsx` format).
 
-Commercial assumptions are centralized rather than scattered across calculation areas.
-
-This makes rate changes easier to manage and reduces the risk of updating one calculation while forgetting another.
-
-### Calculation + Diagnosis
-
-The workbook separates **"What is the charge?"** from **"Can I trust the input?"**
-
-Data Health addresses source-level issues.
-
-Invoice Health addresses billing-output issues.
-
-This two-stage approach is particularly useful when a workbook is used by different people for operations, finance, and customer billing.
-
-### Reuse Instead of Rebuilding
-
-Once the workbook has been configured, the recurring process is primarily:
-
-**enter → review → summarize → bill**
-
-The same framework can be reused across billing cycles rather than rebuilding a new calculation sheet each time.
-
----
-
-## Requirements
-
-This workbook relies on modern Excel dynamic-array functionality.
-
-**Required:**
-
-* Microsoft 365, or
-* Excel 2021 or later
-* Dynamic-array functions including `MAP`, `LAMBDA`, `UNIQUE`, and `FILTER`
-
-**Not designed for:**
-
-* Excel 2016
-* Excel 2013
-* older Excel versions without the required dynamic-array engine
-* third-party spreadsheet software without equivalent function support
-
-The implementation also does **not require VBA**.
+</details>
 
 ---
 
-## Typical Operating Cycle
+## Questions, Feedback & Ongoing Product Updates
 
-### Initial Setup
+This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest improvements, report issues, or follow product updates through the links below:
 
-1. Open the workbook.
-2. Review the system settings.
-3. Enter the applicable storage, labor, transport, and billing-cycle assumptions.
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open the 3PL Warehouse Billing bug report form](https://github.com/HyVoid/3PL-logistics-invoicing-tracker/issues/new?template=bug-report.yml) *(include your workbook version, Excel version, affected worksheet or workflow step, expected vs. actual result, and reproducible steps)*
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-### Daily Operations
-
-1. Add new warehouse activity to the operational log.
-2. Enter receiving and dispatch information.
-3. Record pallet quantity, work hours, and transport status.
-4. Review **Data Health** for exceptions.
-
-### Biweekly Billing
-
-1. Open the billing summary.
-2. Review customer-period totals.
-3. Select the customer in the billing statement.
-4. Select the corresponding billing period.
-5. Confirm **Invoice Health** shows a valid billing state.
-6. Review the line items.
-7. Print or export the statement as PDF.
-
-The intended user experience is simple:
-
-> **Set the rules once. Record the work. Review the result. Bill the customer.**
+*Privacy & data handling reminder: Share synthetic or adequately de-identified examples only. Do not publish raw workbooks, client account names, contracted 3PL rate cards, customer shipment logs, warehouse addresses, invoices, or confidential operational datasets in public GitHub issues or discussions. Use fictional customer IDs, pallet counts, and rates. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—test with synthetic data whenever uncertain.*
 
 ---
 
-## Maintenance
+## About Theseus Workshop
 
-The workbook is designed around low-maintenance recurring use.
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-Normal operation should involve:
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-* updating warehouse activity
-* keeping dispatch dates current
-* reviewing Data Health warnings
-* changing commercial assumptions only when the underlying billing rules change
-* reviewing customer-period totals before issuing statements
+- **Get this tool:** [Warehouse Billing & 3PL Invoicing Excel Workbook](https://www.theseusworkshop.com/l/liwdi?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=warehouse-billing-control)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
 
-The calculation areas should not be manually overwritten.
+### Companion Tools
 
-In particular, the dynamic-array formula area in the operational sheet must remain clear so that calculations can spill into new records automatically.
+If your warehouse billing workflow connects to ERP inventory profitability, multi-warehouse fulfillment allocation, landed-cost reconciliation, or shop-floor material planning, these adjacent tools cover related logistics and operations decisions:
 
----
-
-## Limitations
-
-This toolkit is intentionally focused.
-
-It is **not** intended to replace:
-
-* a full warehouse management system
-* inventory management software
-* accounting software
-* customer relationship management software
-* payment collection systems
-* a general ERP
-
-It calculates and organizes charges according to the configured business rules. It does not independently determine whether those commercial rules are appropriate for a particular contract.
-
-For performance, the implementation recommends keeping a workbook below approximately **100,000 operational rows** and archiving older data annually if necessary.
-
----
-
-## Other Tools in This Series
-
-* **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — Which projects are drifting on time cost or margin? — Analyze project labor cost allocation and profitability across active project portfolios.
-* **[Caf-audit-tool-for-efficient-reviews](https://github.com/HyVoid/Caf-audit-tool-for-efficient-reviews)** — Which operational dimension is costing the most revenue and does the financial leakage demand immediate intervention? — Convert structured cafe observations into a weighted diagnostic score financial leakage estimate and prioritized corrective action list.
-* **[Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit](https://github.com/HyVoid/Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit)** — Is the menu consistently priced across all modifier combinations and sizes or are there hidden pricing errors waiting to surface? — Centralize restaurant menu configuration modifier pricing rules and POS-ready menu data into one governed source of truth.
-* **[wedding-planner](https://github.com/HyVoid/wedding-planner)** — Which wedding planning tasks costs and timelines need coordination? — Coordinate vendor management task tracking and budget control across wedding planning workflows.
-* **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — Is labor capacity being utilized efficiently or does the operation need different staffing or scheduling? — Transform production plans and labor data into capacity utilization labor cost allocation and staffing decisions.
-* **[cin7-excel-reporting-template](https://github.com/HyVoid/cin7-excel-reporting-template)** — What does Cin7 operating data say about business performance? — Translate Cin7 inventory and operations data into actionable business performance insights.
-* **[employee-performance-dashboard-excel](https://github.com/HyVoid/employee-performance-dashboard-excel)** — Which employees and projects are at risk of delivery failure and where should management intervene before deadlines pass? — Connect annual work planning execution tracking weighted performance evaluation and management reporting into one continuous operational workflow.
-* **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — Which units are losing revenue through undetected vacancy and which turnovers need immediate action? — Transform booking records into live occupancy status vacancy intelligence and operational alerts across an entire rental portfolio.
-* **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Is the organization burning through annual workforce capacity faster than planned and which departments need intervention before overtime costs spiral? — Consolidate payroll spending annual contracted hours overtime ratios and workforce utilization into one cross-department capacity planning framework.
-* **[commercial-hvac-plumbing-bid-estimator](https://github.com/HyVoid/commercial-hvac-plumbing-bid-estimator)** — What is a defensible, auditable bid price for this commercial MEP project? — Estimate and track commercial MEP project costs from takeoff to final bid submission.
-* **[landed-cost-calculator-excel](https://github.com/HyVoid/landed-cost-calculator-excel)** — Why does the SKU-level landed cost from my ERP differ from the freight forwarder's API, and which allocation method is causing the margin erosion? — Reconcile and benchmark landed cost calculations against a practitioner template to trace SKU-level cost allocation differences to their underlying accounting logic.
-* **[hoa-budget-accounting-spreadsheet](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet)** — Are our HOA funds being allocated correctly and are we on track with our budget? — Categorize transactions and generate budget variance reports for HOA financial management.
-* **[homeowner-management-excel-template](https://github.com/HyVoid/homeowner-management-excel-template)** — What is my true total cost of homeownership, including all hidden expenses? — Calculate the total cost of homeownership by integrating mortgage, utilities, maintenance, and capital improvements.
-* **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Will my current crew be able to handle the workload when project dates shift and overlap? — Forecast crew demand and staffing gaps across a 12-month horizon to support capacity planning decisions.
-* **[Schedule-Driven-Construction-Cash-Curve-Workbook](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook)** — How will my construction project's cash flow and planned progress unfold over time based on the schedule? — Convert construction schedules and bid-item registers into automated S-curves, time-phased cost forecasts, and planned progress trackers.
-* **[shop-floor-mrp-kanban-excel-system](https://github.com/HyVoid/shop-floor-mrp-kanban-excel-system)** — Will our shift-level welding schedule run without line-stop material shortages? — Calculate BOM-driven material requirements and Kanban replenishment signals from shift-level production schedules.
-
-## Questions, Feedback & Product Updates
-
-This repository is part of the Theseus Workshop collection of lightweight, reusable business decision-support tools. Feedback is welcome on practical usage questions, workflow gaps, reproducible calculation problems, and improvement ideas.
-
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the [Report a bug issue form](https://github.com/HyVoid/3PL-logistics-invoicing-tracker/issues/new?template=bug-report.yml) in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
+- **[cin7-excel-reporting-template](https://github.com/HyVoid/cin7-excel-reporting-template)** — Converts Cin7 Core and Omni CSV exports into SKU gross margins, multi-warehouse ATP availability, ABC inventory health, and PO cost variance reports.
+- **[inventory-allocation-fulfillment-excel](https://github.com/HyVoid/inventory-allocation-fulfillment-excel)** — Reconciles physical stock, order reservations, in-transit containers, and open POs across multiple warehouse locations to evaluate OTIF feasibility and net procurement needs.
+- **[landed-cost-calculator-excel](https://github.com/HyVoid/landed-cost-calculator-excel)** — Reconciles ERP SKU-level landed costs against freight forwarder bills and allocation methodologies to trace margin erosion.
+- **[shop-floor-mrp-kanban-excel-system](https://github.com/HyVoid/shop-floor-mrp-kanban-excel-system)** — Calculates BOM-driven material requirements and Kanban replenishment signals from shift-level production schedules.
 
 ---
 
 ## License
 
-This project is released under the **Apache License 2.0**.
+The files in this repository are licensed under the **Apache License 2.0**.
 
-See the `LICENSE` file for the complete license text.
+See the [LICENSE](LICENSE) file for the complete license text. You are free to use, modify, and distribute repository materials covered by this license in accordance with its terms. If packaged Excel deliverables downloaded via external store listings specify additional or separate terms, refer to the license documentation included with that package.
 
 ---
 
-## Final Note
+## Stay Connected with Theseus Workshop
 
-Warehouse billing does not need to become a large software project just because several charging rules are involved.
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
 
-If your process is fundamentally:
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
 
-**warehouse activity → storage + handling + transport charges → biweekly customer billing**
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
 
-then a focused Excel workflow can be enough.
-
-This toolkit is designed to keep that workflow visible, repeatable, and auditable — while leaving the business in the familiar Excel environment.
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your warehouse billing and logistics operations clearer, smoother, and more rewarding.
